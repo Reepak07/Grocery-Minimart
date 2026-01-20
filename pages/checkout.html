@@ -1,0 +1,25 @@
+
+<!DOCTYPE html><html><head>
+<title>Checkout</title>
+<link rel="stylesheet" href="../css/style.css">
+</head><body class="center">
+<div class="form-box">
+<h2>Checkout</h2>
+<input id="addr" placeholder="Delivery Address">
+<a href="https://maps.google.com" target="_blank">📍 Select Delivery Location</a>
+<select id="pay">
+<option value="">Select Payment</option>
+<option>Cash on Delivery</option>
+<option>Online Payment</option>
+</select>
+<div class="add-btn" onclick="place()">Place Order</div>
+<p id="msg"></p>
+</div>
+<script>
+function place(){
+if(!addr.value || !pay.value){msg.innerText="Address & payment required";return;}
+if(pay.value==="Online Payment"){msg.innerText="Online payment under construction";return;}
+window.location.href="success.html";
+}
+</script>
+</body></html>
